@@ -1,0 +1,24 @@
+:root {
+    --color-oscuro: #b14460;
+    --color-semioscuro: #da9ea6;
+    --color-semiclaro: #f9d0d6;
+    --color-claro: #f5f0ed;
+
+    --fuente-titulos: "Playfair Display", serif;
+    --fuente-textos: "Cormorant Garamond", serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    font-family: var(--fuente-titulos);
+    font-size: 50px;
+}
+
+main{
+    font-family: var(--fuente-textos);
+    font-size: 20px;
+}
