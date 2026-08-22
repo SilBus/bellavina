@@ -8,17 +8,119 @@
     --fuente-textos: "Cormorant Garamond", serif;
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-header{
-    font-family: var(--fuente-titulos);
-    font-size: 50px;
+
+/*NAV*/
+
+.alto-logo {
+    width: 150px;
 }
 
-main{
-    font-family: var(--fuente-textos);
-    font-size: 20px;
+.style-nav {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: black;
+}
+
+.style-nav-1 {
+    display: flex;
+    justify-content: center;
+}
+
+.style-nav-li {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: black;
+}
+
+/*CARRUSEL*/
+
+.altura-carrusel {
+    height: 550px;
+}
+
+/*CARDS*/
+
+.estilo-card {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+}
+
+.estilo-titulo {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    font-family: var(--fuente-titulos);
+    font-size: 30px;
+    color: var(--color-semioscuro);
+}
+
+.style-titulo-card {
+    font-family: var(--fuente-titulos);
+    font-weight: 500;
+    font-size: 22px;
+    color: var(--color-oscuro);
+}
+
+.estilo-card2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    gap: 5px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.estilo-card-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-card {
+    background-color: var(--color-claro);
+}
+
+.card-padd {
+    padding: 10px;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.style-btn {
+    background-color: var(--color-oscuro);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--color-claro);
+}
+
+.style-btn:hover {
+    background-color: var(--color-semiclaro);
+    color: var(--color-oscuro);
+}
+
+
+/*FOOTER*/
+
+footer {
+    background-color: var(--color-semioscuro);
+}
+
+@media (max-width: 500px) {
+    .estilo-card {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        justify-items: center;
+    }
 }

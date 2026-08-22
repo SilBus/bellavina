@@ -1,20 +1,324 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/style.css">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>BELLAVINA</title>
 </head>
+
 <body>
-    <header>Cosmetics</header>
-    <main>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel eum, nostrum cumque distinctio deleniti voluptatem saepe ducimus ullam quis, accusantium voluptates quia nemo cupiditate doloremque quod nulla. Molestiae, molestias beatae?</main>
-    <footer></footer>
+  <header>
+
+    <nav class="navbar navbar-expand-lg bg-body-white">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img src="./img/LOGO ESCRITO TRANSPARENTE.png" class="alto-logo" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse style-nav-1" id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0 style-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">HOME</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                TIENDA
+              </a>
+              <ul class="dropdown-menu">
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Higiene</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Exfoliantes</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Serums</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Cremas</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Mascarillas</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Brumas</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Protectores solares</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Ampollas</a></li>
+                <li><a class="dropdown-item style-nav-li" href="#">Accesorios</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">PROMOS</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                RUTINAS DE SKINCARE
+              </a>
+              <ul class="dropdown-menu">
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Pieles grasas</a></li>
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Pieles secas</a></li>
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Pieles con rosácea</a></li>
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Pieles desvitalizadas/deshidratadas</a></li>
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Rutina antiage</a></li>
+                <li class="style-nav-li"><a class="dropdown-item" href="#">Detox para realzar glow</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">PREGUNTAS FRECUENTES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">CONTACTO</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./img/LOGO.png" class="d-block w-100 altura-carrusel" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./img/Diseño sin título (15).png" class="d-block w-100 altura-carrusel" alt="logotipo">
+        </div>
+        <div class="carousel-item">
+          <img src="..." class="d-block w-100 altura-carrusel" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <section>
+
+      <h2 class="estilo-titulo">Shop por categorias</h2>
+
+      <div class="estilo-card">
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/higiene-facial.png" class="card-padd card-img-top" alt="higiene-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">HIGIENE</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/exfoliantes.png" class="card-padd card-img-top" alt="exfoliante-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">EXFOLIANTES</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/bruma-facial.png" class="card-padd card-img-top" alt="bruma-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">BRUMAS</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/serums.png" class="card-padd card-img-top" alt="serum-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">SERUMS</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="estilo-card">
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/mascarillas.png" class="card-padd card-img-top" alt="mascarilla-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">MASCARILLAS</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="./img/cremas.png" class="card-padd card-img-top" alt="cremas">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">CREMAS</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="" class="card-padd card-img-top" alt="bruma-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="" class="card-padd card-img-top" alt="serum-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="estilo-card">
+
+        <div class="card bg-card mt-5" style="width: 18rem;">
+          <img src="" class="card-padd card-img-top" alt="higiene-facial">
+          <div class="card-body">
+            <h5 class="card-title style-titulo-card">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn style-btn">Ver todo</a>
+          </div>
+        </div>
+
+      </div>
+
+
+      <h2 class="estilo-titulo">Best Sellers</h2>
+
+      <div class="estilo-card">
+
+        <div class="card" style="width: 18rem;">
+          <img src="..." class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+          <img src="..." class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+          <img src="..." class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick ex
+              ample text to build on the card title and make up the bulk of the card’s content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+
+        <div class="card" style="width: 18rem;">
+          <img src="..." class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+              content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="estilo-card-banner">
+      <div class="card mb-3 mt-5" style="max-width: 900px;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="..." class="img-fluid rounded-start" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+                content. This content is a little bit longer.</p>
+              <p class="card-text"><small class="text-body-secondary">Last updated 4 mins ago</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="estilo-card2">
+      <div class="card mb-3" style="max-width: 650px;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="..." class="img-fluid rounded-start" alt="...">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+                content. This content is a little bit longer.</p>
+              <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card mb-3" style="max-width: 650px;">
+        <div class="row g-0">
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional
+                content. This content is a little bit longer.</p>
+              <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <img src="..." class="img-fluid rounded-start" alt="...">
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ducimus ratione aperiam placeat sapiente non. Voluptas,
+    dolores et deserunt earum commodi nemo vero animi modi nobis!
+  </footer>
 </body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
 </html>
